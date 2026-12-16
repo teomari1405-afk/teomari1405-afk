@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/teo-banner.svg" alt="TEO MARINHO. Marketing na MedSafe. Marketing: funis, landing pages e vídeo para saúde e educação. Sistemas: CRM com funil, metas, permissões e WhatsApp. Projeto: Intensivo HGV 2027. Ferramentas: Node, TypeScript, React, PostgreSQL, Python." style="max-width: 100%;">
+  <img src="assets/teo-banner-terminal.svg" alt="TEO MARINHO. Marketing na MedSafe. Marketing, funis, landing pages, CRM, automação, Node, TypeScript, React, PostgreSQL, Python. Últimos trabalhos: CRM para assessoria de marketing e página de vendas Intensivo HGV 2027." style="max-width: 100%;">
 </p>
 
 <p align="center">
