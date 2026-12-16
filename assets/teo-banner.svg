@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="TEO MARINHO. Marketing na MedSafe. 01 Marketing: funis, landing pages e vídeo para saúde e educação. 02 Sistemas: CRM para assessoria de marketing com funil, metas, permissões e WhatsApp. 03 Projeto: página de vendas do Intensivo HGV 2027. Ferramentas: Node, TypeScript, React, PostgreSQL, Python.">
+  <defs>
+    <clipPath id="c"><rect width="1000" height="560" rx="16"/></clipPath>
+    <clipPath id="dir"><polygon points="640,0 1000,0 1000,560 470,560"/></clipPath>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF3B44"/><stop offset="1" stop-color="#8E0F18"/></linearGradient>
+    <linearGradient id="vinheta" x1="0" x2="1"><stop offset="0" stop-color="#0A0A0A" stop-opacity="0"/><stop offset="1" stop-color="#0A0A0A" stop-opacity="0.85"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif}
+    .t text,text.t{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .teo{font-size:150px;fill:#F4F4F4;letter-spacing:-4px}
+    .mar{font-size:92px;fill:none;stroke:#F4F4F4;stroke-width:2;letter-spacing:2px}
+    .cargo{font-size:17px;letter-spacing:7px;fill:#FF3B44;font-weight:700}
+    .n{font-size:13px;letter-spacing:4px;fill:#FF3B44}
+    .h{font-size:20px;fill:#F4F4F4;letter-spacing:1px}
+    .p{font-size:13.5px;fill:#9C9C9C}
+    .fer{font-size:12px;letter-spacing:4px;fill:#6A6A6A}
+    .s1{animation:cor 7s linear infinite}
+    .s2{animation:cor 9s linear infinite -3s}
+    .s3{animation:cor 11s linear infinite -6s}
+    @keyframes cor{from{transform:translateX(-300px)}to{transform:translateX(1100px)}}
+    .pulso{animation:pulsa 5s ease-in-out infinite}
+    @keyframes pulsa{0%,100%{opacity:.9}50%{opacity:1;}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="560" fill="#0A0A0A"/>
+    <!-- faixa vermelha diagonal -->
+    <polygon class="pulso" points="640,0 1000,0 1000,560 470,560" fill="url(#red)"/>
+    <polygon points="610,0 640,0 470,560 440,560" fill="#0A0A0A" opacity="0.9"/>
+    <rect x="440" width="560" height="560" fill="url(#vinheta)"/>
+    <!-- riscos de velocidade -->
+    <g opacity="0.45" clip-path="url(#dir)">
+      <rect class="s1" x="0" y="150" width="260" height="2" fill="#FFFFFF"/>
+      <rect class="s2" x="0" y="330" width="180" height="2" fill="#FFFFFF"/>
+      <rect class="s3" x="0" y="250" width="320" height="2" fill="#FFFFFF"/>
+      <rect class="s2" x="0" y="470" width="220" height="2" fill="#FFFFFF"/>
+    </g>
+    <rect width="1000" height="560" fill="none"/>
+
+    <text x="48" y="190" class="teo">TEO</text>
+    <text x="50" y="272" class="mar">MARINHO</text>
+    <text x="52" y="322" class="t cargo">MARKETING @ MEDSAFE</text>
+
+    <g class="t">
+      <text x="52" y="388" class="n">01</text><text x="92" y="388" class="h" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:700">Marketing</text>
+      <text x="92" y="410" class="p">Funis, landing pages e vídeo para saúde e educação.</text>
+      <text x="52" y="448" class="n">02</text><text x="92" y="448" class="h" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:700">Sistemas</text>
+      <text x="92" y="470" class="p">CRM com funil, metas, permissões e WhatsApp. No ar.</text>
+      <text x="52" y="508" class="n">03</text><text x="92" y="508" class="h" style="font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:700">Intensivo HGV 2027</text>
+      <text x="92" y="530" class="p">Página de vendas de evento presencial, com símbolo 3D interativo.</text>
+    </g>
+
+    <g class="t" transform="translate(956 60)">
+      <text text-anchor="end" class="fer" style="fill:#F4F4F4;font-weight:700">NODE</text>
+      <text text-anchor="end" y="26" class="fer" style="fill:#F4F4F4;font-weight:700">TYPESCRIPT</text>
+      <text text-anchor="end" y="52" class="fer" style="fill:#F4F4F4;font-weight:700">REACT</text>
+      <text text-anchor="end" y="78" class="fer" style="fill:#F4F4F4;font-weight:700">POSTGRESQL</text>
+      <text text-anchor="end" y="104" class="fer" style="fill:#F4F4F4;font-weight:700">PYTHON</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="559" rx="16" fill="none" stroke="#2A2A2A"/>
+</svg>
